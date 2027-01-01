@@ -76,6 +76,7 @@ The overhauled Dot Bookstore website will include:
 - **Image bloat hurting Performance:** Adding book covers can slow down Mobile LCP. *Mitigation:* Resize covers to display dimensions, export as WebP, and enforce Lighthouse checks on every PR.
 - **Scope creep:** Trying to build full e-commerce checkout in Sprint 1 could delay launch. *Mitigation:* Keep Phase 1–3 focused on discovery and lead capture ("Notify me") before adding payments.
 - **Form spam or invalid emails:** Public forms can receive junk submissions. *Mitigation:* Add HTML5 + server-side email validation and basic rate limiting on the API endpoint.
+- **Mobile layout regressions:** New catalog grids can break on small screens. *Mitigation:* Test on mobile viewports in Chrome DevTools before every merge.
 
 ---
 
